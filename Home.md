@@ -7,7 +7,7 @@ The initial idea is more to cut my teeth on a few technologies. The loosely targ
 
 
 ### Rev. 1:
-1. First off I want to simply store form data into a table and remotely to a remote database.
+1. First off I want to simply store form data into a table and to a remote database.
 2. Overlay stored data onto a map (Mapbox or GMaps).
 
 ### Rev. 2:
