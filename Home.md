@@ -2,6 +2,10 @@
 
 The initial idea is more to cut my teeth on a few technologies. The loosely targeted release cycle would be:
 
+
+***
+
+
 ### Rev. 1:
 1a) First off I want to simply store form data into a table and remotely to a remote database.
 1b) Overlay stored data onto a map (Mapbox or GMaps).
